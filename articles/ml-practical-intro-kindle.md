@@ -72,3 +72,4 @@ B5判のペーパーバック（税込2,420円）は、現在審査中です。�
 ご興味のある方は、次のページからご覧ください。
 
 [https://www.amazon.co.jp/dp/B0HR63C213](https://www.amazon.co.jp/dp/B0HR63C213)
+
